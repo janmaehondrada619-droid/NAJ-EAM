@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Music Playlist</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div>
+      <h1>MELODY HUB</h1>
+    </div>
+    <span class="hero-pill">NAJ EAM</span>
+  </header>
+
+  <div class="player-app">
+    <aside class="artist-panel">
+      <h2>Artists</h2>
+      <div id="artist-cards" class="artist-cards"></div>
+    </aside>
+
+    <main class="player-panel">
+      <section class="now-playing-card">
+        <div class="player-info">
+          <div>
+            <span class="label">Now Playing</span>
+            <h2 id="track-title">Select a song</h2>
+            <p id="artist-name">Choose an artist to begin</p>
+          </div>
+        </div>
+
+        <div class="track-actions">
+          <button id="shuffle-btn" type="button">Shuffle</button>
+          <button id="next-btn" type="button">Next track</button>
+        </div>
+        <div class="audio-controls">
+          <audio id="audio-player" controls preload="metadata">
+          </audio>
+        </div>
+      </section>
+
+      <section class="playlist-card">
+        <div class="playlist-header">
+          <h2>Playlist</h2>
+          <p id="playlist-subtitle">Choose an artist to view songs.</p>
+        </div>
+        <ul id="song-list" class="song-list"></ul>
+      </section>
+    </main>
+  </div>
+
+  <div class="music-particles">
+    <div class="tulip"></div>
+    <div class="tulip"></div>
+    <div class="tulip"></div>
+    <div class="tulip"></div>
+    <div class="tulip"></div>
+    <div class="tulip"></div>
+    <div class="tulip"></div>
+    <div class="tulip"></div>
+    <div class="tulip"></div>
+    <div class="tulip"></div>
+    <div class="tulip"></div>
+    <div class="tulip"></div>
+    <div class="tulip"></div>
+    <div class="tulip"></div>
+    <div class="tulip"></div>
+    <div class="tulip"></div>
+    <div class="tulip"></div>
+    <div class="tulip"></div>
+    <div class="tulip"></div>
+    <div class="tulip"></div>
+  </div>
+
+  <button id="back-to-top" class="back-to-top" title="Back to top">
+    <span>↑</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
